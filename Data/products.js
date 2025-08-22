@@ -1,0 +1,88 @@
+const products = [
+  {
+    id: 1,
+    name: "Wireless Earbuds",
+    image: "https://via.placeholder.com/200x150",
+    price: "$29.99",
+    description: "High-quality wireless earbuds with great sound.",
+  },
+  {
+    id: 2,
+    name: "Smart Watch",
+    image: "https://via.placeholder.com/200x150",
+    price: "$59.99",
+    description: "Stylish smartwatch with health tracking features.",
+  },
+  {
+    id: 3,
+    name: "Bluetooth Speaker",
+    image: "https://via.placeholder.com/200x150",
+    price: "$39.99",
+    description: "Portable speaker with powerful bass and sound.",
+  },
+  {
+    id: 4,
+    name: "Gaming Mouse",
+    image: "https://via.placeholder.com/200x150",
+    price: "$19.99",
+    description: "Ergonomic gaming mouse with RGB lights.",
+  },
+  {
+    id: 5,
+    name: "Mechanical Keyboard",
+    image: "https://via.placeholder.com/200x150",
+    price: "$49.99",
+    description: "Durable mechanical keyboard with blue switches.",
+  },
+  {
+    id: 6,
+    name: "Laptop Stand",
+    image: "https://via.placeholder.com/200x150",
+    price: "$24.99",
+    description: "Aluminum laptop stand with adjustable height.",
+  },
+  {
+    id: 7,
+    name: "Webcam 1080p",
+    image: "https://via.placeholder.com/200x150",
+    price: "$34.99",
+    description: "Full HD webcam for streaming and video calls.",
+  },
+  {
+    id: 8,
+    name: "USB-C Hub",
+    image: "https://via.placeholder.com/200x150",
+    price: "$27.99",
+    description: "Multiport USB-C hub for laptops and tablets.",
+  },
+  {
+    id: 9,
+    name: "External Hard Drive",
+    image: "https://via.placeholder.com/200x150",
+    price: "$79.99",
+    description: "1TB portable external hard drive for storage.",
+  },
+  {
+    id: 10,
+    name: "Wireless Charger",
+    image: "https://via.placeholder.com/200x150",
+    price: "$22.99",
+    description: "Fast wireless charger compatible with all devices.",
+  },
+  {
+    id: 11,
+    name: "LED Desk Lamp",
+    image: "https://via.placeholder.com/200x150",
+    price: "$18.99",
+    description: "Adjustable LED lamp with brightness control.",
+  },
+  {
+    id: 12,
+    name: "Noise Cancelling Headphones",
+    image: "https://via.placeholder.com/200x150",
+    price: "$89.99",
+    description: "Comfortable headphones with noise cancelling.",
+  },
+];
+
+export default products;
