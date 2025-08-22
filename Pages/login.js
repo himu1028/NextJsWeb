@@ -1,11 +1,18 @@
-import React from 'react';
+// pages/login.js
 
-const login = () => {
+import Navbar from "@/Components/Navbar";
+
+
+export default function Login ()  {
     return (
-        <div>
-            
+        
+        <>
+        
+        <div className="flex  items-center justify-center h-screen">
+            <h1 className="text-red-400">This is Login Page</h1>
         </div>
+        </>
     );
 };
 
-export default login;
+

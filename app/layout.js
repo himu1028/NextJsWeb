@@ -2,8 +2,6 @@ import Navbar from '@/Components/Navbar'
 import './globals.css'
 import Footer from '@/Components/Footer'
 
-
-
 export const metadata = {
   title: 'MyShop',
   description: 'A simple Next.js product app',
@@ -12,7 +10,7 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body>
+      <body className='bg-gray-400'>
         <Navbar />
         {children}
         <Footer />

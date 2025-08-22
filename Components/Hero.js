@@ -2,13 +2,13 @@ import Link from "next/link";
 
 const Hero = () => {
   return (
-    <div className="hero min-h-[60vh] bg-base-200">
+    <div className=" w-11/12 h-[80%] mx-auto bg-gray-400">
       <div className="hero-content flex-col lg:flex-row-reverse">
-        <img src="https://via.placeholder.com/300x200" className="rounded-lg shadow-2xl" />
+        <img src="https://i.ibb.co.com/fzT7Dztz/shop.jpg" className="rounded-lg max-h-4/12 shadow-2xl" />
         <div>
-          <h1 className="text-5xl font-bold">Welcome to MyShop</h1>
+          <h1 className="text-5xl  font-bold">Welcome to MyShop</h1>
           <p className="py-6">Find your perfect products at best prices.</p>
-          <Link href="/all-products" className="btn btn-primary">See All Products</Link>
+          <Link href="/" className="btn btn-primary">Browse shop</Link>
         </div>
       </div>
     </div>
